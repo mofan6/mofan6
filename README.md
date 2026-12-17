@@ -8,6 +8,8 @@
 
 ## 🗂️ 项目
 
+- **[MoPDF](https://github.com/mofan6/MoPDF)**：阅读 PDF、电子书和漫画，支持高亮和手写批注。[下载](https://github.com/mofan6/MoPDF/releases/latest)
+
 - **[Moect](https://github.com/mofan6/Moect)**：导出微信聊天记录、朋友圈和表情包。[下载](https://github.com/mofan6/Moect/releases/latest)
 
 - **[Timoa](https://github.com/mofan6/Timoa)**：倒计时、秒表、闹钟和悬浮计时。[下载](https://github.com/mofan6/Timoa/releases/latest)
